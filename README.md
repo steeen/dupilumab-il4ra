@@ -118,10 +118,28 @@ antilichaam-antigeencomplex nodig dat ná de trainingscutoff is gedeponeerd.
 
 ## Licenties
 
-Zie `NOTICE.md`. De AlphaFold Server-output in `data/alphafold_server/` is
-uitsluitend voor niet-commercieel gebruik en mag niet in docking- of
-screeningsoftware worden gebruikt.
+De code (`scripts/`, `notebooks/`) en de afgeleide tabellen in `results/` staan
+onder de MIT-licentie, zie `LICENSE`. De data in `data/` valt daar niet onder en
+behoudt de voorwaarden van de oorspronkelijke bron, zie `NOTICE.md`. De
+AlphaFold Server-output in `data/alphafold_server/` is uitsluitend voor
+niet-commercieel gebruik en mag niet in docking- of screeningsoftware worden
+gebruikt.
 
 ## Achtergrond
 
 Het volledige dossier en het bredere landschapsdocument staan in `docs/README.md`.
+
+## Disclaimer
+
+De code, scripts en analyse in deze repository zijn geschreven door Claude
+(een AI-assistent van Anthropic), in samenwerking met en onder review van de
+auteur. De getallen zijn volledig reproduceerbaar via `scripts/run_analysis.py`
+op de meegeleverde publieke data.
+
+Dit is een onafhankelijk onderzoeks- en oefenproject. Het is niet geaffilieerd
+met, geautoriseerd door of geëndosseerd door Sanofi of Regeneron. "Dupilumab"
+(Dupixent®) wordt uitsluitend ter identificatie genoemd. Alle data komt uit
+publieke bronnen (zie `NOTICE.md`).
+
+Niets in deze repository is medisch, klinisch of farmaceutisch advies. Het werk
+is niet peer-reviewed.
