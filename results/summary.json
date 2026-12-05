@@ -1,0 +1,244 @@
+{
+  "cutoff_angstrom": 4.0,
+  "epitoop_6WGL": {
+    "38": "GLN",
+    "41": "PHE",
+    "42": "LEU",
+    "43": "LEU",
+    "44": "SER",
+    "45": "GLU",
+    "47": "HIS",
+    "66": "ASP",
+    "67": "ASP",
+    "69": "VAL",
+    "71": "ALA",
+    "72": "ASP"
+  },
+  "il4_site_1IAR": {
+    "13": "TYR",
+    "39": "LEU",
+    "41": "PHE",
+    "43": "LEU",
+    "67": "ASP",
+    "69": "VAL",
+    "70": "SER",
+    "71": "ALA",
+    "72": "ASP",
+    "125": "ASP",
+    "127": "TYR",
+    "131": "HIS",
+    "182": "ALA",
+    "183": "TYR"
+  },
+  "overlap": [
+    41,
+    43,
+    67,
+    69,
+    71,
+    72
+  ],
+  "overlap_fractie_van_il4_site": 0.429,
+  "overlap_fractie_van_epitoop": 0.5,
+  "contactparen_in_overlap": [
+    {
+      "receptor": "ASP72",
+      "il4": "ARG88",
+      "afstand_A": 2.87
+    },
+    {
+      "receptor": "ASP67",
+      "il4": "ARG85",
+      "afstand_A": 2.91
+    },
+    {
+      "receptor": "ALA71",
+      "il4": "ASN89",
+      "afstand_A": 3.02
+    },
+    {
+      "receptor": "PHE41",
+      "il4": "ASP87",
+      "afstand_A": 3.32
+    },
+    {
+      "receptor": "VAL69",
+      "il4": "ASN89",
+      "afstand_A": 3.53
+    },
+    {
+      "receptor": "PHE41",
+      "il4": "ARG53",
+      "afstand_A": 3.63
+    },
+    {
+      "receptor": "LEU43",
+      "il4": "TYR56",
+      "afstand_A": 3.68
+    },
+    {
+      "receptor": "VAL69",
+      "il4": "ARG85",
+      "afstand_A": 3.7
+    },
+    {
+      "receptor": "ASP67",
+      "il4": "ARG88",
+      "afstand_A": 3.77
+    },
+    {
+      "receptor": "VAL69",
+      "il4": "GLU9",
+      "afstand_A": 3.78
+    },
+    {
+      "receptor": "PHE41",
+      "il4": "TRP91",
+      "afstand_A": 3.83
+    },
+    {
+      "receptor": "PHE41",
+      "il4": "ARG88",
+      "afstand_A": 3.92
+    },
+    {
+      "receptor": "PHE41",
+      "il4": "TYR56",
+      "afstand_A": 3.97
+    },
+    {
+      "receptor": "VAL69",
+      "il4": "ARG88",
+      "afstand_A": 4.35
+    },
+    {
+      "receptor": "LEU43",
+      "il4": "ARG53",
+      "afstand_A": 4.41
+    },
+    {
+      "receptor": "LEU43",
+      "il4": "SER57",
+      "afstand_A": 4.87
+    },
+    {
+      "receptor": "ASP72",
+      "il4": "ASN89",
+      "afstand_A": 5.15
+    },
+    {
+      "receptor": "ALA71",
+      "il4": "GLY92",
+      "afstand_A": 5.71
+    },
+    {
+      "receptor": "LEU43",
+      "il4": "ARG88",
+      "afstand_A": 5.95
+    }
+  ],
+  "nummering_check": {
+    "gedeelde_residunummers": 178,
+    "identiek": 176
+  },
+  "af3_complex": {
+    "ketenlengtes": {
+      "A": 234,
+      "B": 217,
+      "C": 218
+    },
+    "receptorketen": "C",
+    "voorspeld_epitoop": [
+      38,
+      39,
+      41,
+      42,
+      43,
+      44,
+      45,
+      47,
+      64,
+      65,
+      66,
+      67,
+      69,
+      71,
+      72,
+      74
+    ],
+    "recall": 1.0,
+    "precisie": 0.75,
+    "gemist": [],
+    "extra": [
+      39,
+      64,
+      65,
+      74
+    ],
+    "confidences": {
+      "chain_ids": [
+        "A",
+        "B",
+        "C"
+      ],
+      "chain_iptm": [
+        0.79,
+        0.77,
+        0.67
+      ],
+      "chain_pair_iptm": [
+        [
+          0.83,
+          0.89,
+          0.69
+        ],
+        [
+          0.89,
+          0.85,
+          0.66
+        ],
+        [
+          0.69,
+          0.66,
+          0.76
+        ]
+      ],
+      "chain_pair_pae_min": [
+        [
+          0.76,
+          0.95,
+          1.55
+        ],
+        [
+          0.95,
+          0.76,
+          1.72
+        ],
+        [
+          1.55,
+          2.45,
+          0.76
+        ]
+      ],
+      "chain_ptm": [
+        0.83,
+        0.85,
+        0.76
+      ],
+      "fraction_disordered": 0.04,
+      "has_clash": 0.0,
+      "iptm": 0.8,
+      "ptm": 0.84,
+      "ranking_score": 0.83
+    }
+  },
+  "af_db_monomeer": {
+    "offset_naar_uniprot": 25,
+    "ca_paren": 177,
+    "rmsd_totaal_A": 1.66,
+    "rmsd_epitoop_A": 1.35,
+    "rmsd_overig_A": 1.68,
+    "plddt_totaal": 94.6,
+    "plddt_epitoop": 91.0
+  }
+}
